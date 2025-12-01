@@ -1,0 +1,429 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9F9BB2A72EDDDC5C000E7AF0 /* sucursales.json in Resources */ = {isa = PBXBuildFile; fileRef = 9F9BB2A62EDDDC5C000E7AF0 /* sucursales.json */; };
+		9F9BB2A92EDDDCED000E7AF0 /* productos.json in Resources */ = {isa = PBXBuildFile; fileRef = 9F9BB2A82EDDDCED000E7AF0 /* productos.json */; };
+		9F9BB2AB2EDDE05D000E7AF0 /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9F9BB2AA2EDDE05D000E7AF0 /* MainInterface.storyboard */; };
+		9F9BB2AD2EDDE454000E7AF0 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F9BB2AC2EDDE454000E7AF0 /* MainViewController.swift */; };
+		9F9BB2AF2EDDF1E1000E7AF0 /* SucursalesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F9BB2AE2EDDF1E1000E7AF0 /* SucursalesViewController.swift */; };
+		9F9BB2B12EDDF31F000E7AF0 /* ProductosViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F9BB2B02EDDF31F000E7AF0 /* ProductosViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9F9BB2852EDDD5F4000E7AF0 /* AlmacenApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlmacenApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F9BB2A62EDDDC5C000E7AF0 /* sucursales.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sucursales.json; sourceTree = "<group>"; };
+		9F9BB2A82EDDDCED000E7AF0 /* productos.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = productos.json; sourceTree = "<group>"; };
+		9F9BB2AA2EDDE05D000E7AF0 /* MainInterface.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = MainInterface.storyboard; sourceTree = "<group>"; };
+		9F9BB2AC2EDDE454000E7AF0 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		9F9BB2AE2EDDF1E1000E7AF0 /* SucursalesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SucursalesViewController.swift; sourceTree = "<group>"; };
+		9F9BB2B02EDDF31F000E7AF0 /* ProductosViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductosViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9F9BB2972EDDD5F5000E7AF0 /* Exceptions for "AlmacenApp" folder in "AlmacenApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9F9BB2842EDDD5F4000E7AF0 /* AlmacenApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9F9BB2872EDDD5F4000E7AF0 /* AlmacenApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9F9BB2972EDDD5F5000E7AF0 /* Exceptions for "AlmacenApp" folder in "AlmacenApp" target */,
+			);
+			path = AlmacenApp;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9F9BB2822EDDD5F4000E7AF0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9F9BB27C2EDDD5F4000E7AF0 = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2A02EDDD7B6000E7AF0 /* Views */,
+				9F9BB29F2EDDD7A6000E7AF0 /* ViewModels */,
+				9F9BB29E2EDDD79A000E7AF0 /* Models */,
+				9F9BB29D2EDDD71A000E7AF0 /* DataSource */,
+				9F9BB2872EDDD5F4000E7AF0 /* AlmacenApp */,
+				9F9BB2862EDDD5F4000E7AF0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9F9BB2862EDDD5F4000E7AF0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2852EDDD5F4000E7AF0 /* AlmacenApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9F9BB29D2EDDD71A000E7AF0 /* DataSource */ = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2A62EDDDC5C000E7AF0 /* sucursales.json */,
+				9F9BB2A82EDDDCED000E7AF0 /* productos.json */,
+			);
+			path = DataSource;
+			sourceTree = "<group>";
+		};
+		9F9BB29E2EDDD79A000E7AF0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9F9BB29F2EDDD7A6000E7AF0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9F9BB2A02EDDD7B6000E7AF0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2A32EDDD86B000E7AF0 /* Productos */,
+				9F9BB2A22EDDD85F000E7AF0 /* Sucursales */,
+				9F9BB2A12EDDD84C000E7AF0 /* Main */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9F9BB2A12EDDD84C000E7AF0 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2AA2EDDE05D000E7AF0 /* MainInterface.storyboard */,
+				9F9BB2AC2EDDE454000E7AF0 /* MainViewController.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		9F9BB2A22EDDD85F000E7AF0 /* Sucursales */ = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2AE2EDDF1E1000E7AF0 /* SucursalesViewController.swift */,
+			);
+			path = Sucursales;
+			sourceTree = "<group>";
+		};
+		9F9BB2A32EDDD86B000E7AF0 /* Productos */ = {
+			isa = PBXGroup;
+			children = (
+				9F9BB2B02EDDF31F000E7AF0 /* ProductosViewController.swift */,
+			);
+			path = Productos;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9F9BB2842EDDD5F4000E7AF0 /* AlmacenApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F9BB2982EDDD5F5000E7AF0 /* Build configuration list for PBXNativeTarget "AlmacenApp" */;
+			buildPhases = (
+				9F9BB2812EDDD5F4000E7AF0 /* Sources */,
+				9F9BB2822EDDD5F4000E7AF0 /* Frameworks */,
+				9F9BB2832EDDD5F4000E7AF0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9F9BB2872EDDD5F4000E7AF0 /* AlmacenApp */,
+			);
+			name = AlmacenApp;
+			packageProductDependencies = (
+			);
+			productName = AlmacenApp;
+			productReference = 9F9BB2852EDDD5F4000E7AF0 /* AlmacenApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9F9BB27D2EDDD5F4000E7AF0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					9F9BB2842EDDD5F4000E7AF0 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+				};
+			};
+			buildConfigurationList = 9F9BB2802EDDD5F4000E7AF0 /* Build configuration list for PBXProject "AlmacenApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9F9BB27C2EDDD5F4000E7AF0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9F9BB2862EDDD5F4000E7AF0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9F9BB2842EDDD5F4000E7AF0 /* AlmacenApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9F9BB2832EDDD5F4000E7AF0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F9BB2AB2EDDE05D000E7AF0 /* MainInterface.storyboard in Resources */,
+				9F9BB2A92EDDDCED000E7AF0 /* productos.json in Resources */,
+				9F9BB2A72EDDDC5C000E7AF0 /* sucursales.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9F9BB2812EDDD5F4000E7AF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F9BB2AF2EDDF1E1000E7AF0 /* SucursalesViewController.swift in Sources */,
+				9F9BB2B12EDDF31F000E7AF0 /* ProductosViewController.swift in Sources */,
+				9F9BB2AD2EDDE454000E7AF0 /* MainViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9F9BB2992EDDD5F5000E7AF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AlmacenApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Cibertec.AlmacenApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9F9BB29A2EDDD5F5000E7AF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AlmacenApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Cibertec.AlmacenApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9F9BB29B2EDDD5F5000E7AF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9F9BB29C2EDDD5F5000E7AF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9F9BB2802EDDD5F4000E7AF0 /* Build configuration list for PBXProject "AlmacenApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F9BB29B2EDDD5F5000E7AF0 /* Debug */,
+				9F9BB29C2EDDD5F5000E7AF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F9BB2982EDDD5F5000E7AF0 /* Build configuration list for PBXNativeTarget "AlmacenApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F9BB2992EDDD5F5000E7AF0 /* Debug */,
+				9F9BB29A2EDDD5F5000E7AF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9F9BB27D2EDDD5F4000E7AF0 /* Project object */;
+}
